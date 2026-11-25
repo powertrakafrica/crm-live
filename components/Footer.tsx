@@ -88,7 +88,7 @@ export default function Footer() {
                 {/* Bottom Bar */}
                 <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <p className="text-xs text-slate-500">
-                        &copy; {new Date().getFullYear()} TEPS. All rights reserved.
+                        &copy; {new Date().getFullYear()} The Essential Group Ltd. All rights reserved.
                     </p>
                     <div className="flex items-center gap-6">
                         <Link href="#" className="text-xs text-slate-500 hover:text-slate-300 transition-colors">Terms</Link>
