@@ -71,11 +71,18 @@ export default function Footer() {
                         <ul className="space-y-3">
                             <li className="flex items-start gap-3">
                                 <MapPin className="h-4 w-4 text-slate-500 mt-0.5 shrink-0" />
-                                <span className="text-sm text-slate-400">Accra, Greater Accra, Ghana</span>
+                                <address className="text-sm text-slate-400 not-italic leading-relaxed">
+                                    GM-008-3606, 40 Ontario St<br />
+                                    Madina, Greater Accra Region<br />
+                                    Ghana
+                                </address>
                             </li>
-                            <li className="flex items-center gap-3">
-                                <Phone className="h-4 w-4 text-slate-500 shrink-0" />
-                                <span className="text-sm text-slate-400">+233 20 000 0000</span>
+                            <li className="flex items-start gap-3">
+                                <Phone className="h-4 w-4 text-slate-500 mt-0.5 shrink-0" />
+                                <div className="flex flex-col gap-1 text-sm">
+                                    <a href="tel:+233550553363" className="text-slate-400 hover:text-white transition-colors">055 055 3363</a>
+                                    <a href="tel:+233551963133" className="text-slate-400 hover:text-white transition-colors">055 196 3133</a>
+                                </div>
                             </li>
                             <li className="flex items-center gap-3">
                                 <Mail className="h-4 w-4 text-slate-500 shrink-0" />
