@@ -86,7 +86,7 @@ export default function Footer() {
                             </li>
                             <li className="flex items-center gap-3">
                                 <Mail className="h-4 w-4 text-slate-500 shrink-0" />
-                                <span className="text-sm text-slate-400">hello@teps.com</span>
+                                <a href="mailto:hello@teps.africa" className="text-sm text-slate-400 hover:text-white transition-colors">hello@teps.africa</a>
                             </li>
                         </ul>
                     </div>
